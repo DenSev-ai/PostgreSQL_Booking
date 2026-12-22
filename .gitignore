@@ -1,0 +1,17 @@
+# Секреты и локальные настройки
+.env
+
+# Виртуальное окружение
+venv/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Редакторы и ОС
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
