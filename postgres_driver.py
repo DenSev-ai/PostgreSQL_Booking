@@ -365,7 +365,7 @@ class PostgresSQLDriver:
 
     # ------------------------------------------------------------ служебное
     def table_columns(self, table: str) -> list[dict[str, Any]]:
-        """Колонки таблицы из information_schema — для скриншота схемы."""
+        """Колонки таблицы из information_schema — метаданные для самопроверки."""
         return self.fetch_all(
             """
             SELECT column_name, data_type, is_nullable, column_default
